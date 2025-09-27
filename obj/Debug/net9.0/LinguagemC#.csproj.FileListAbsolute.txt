@@ -1,0 +1,14 @@
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\LinguagemC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\LinguagemC#.AssemblyInfoInputs.cache
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\LinguagemC#.AssemblyInfo.cs
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\LinguagemC#.csproj.CoreCompileInputs.cache
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\bin\Debug\net9.0\LinguagemC#.exe
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\bin\Debug\net9.0\LinguagemC#.deps.json
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\bin\Debug\net9.0\LinguagemC#.runtimeconfig.json
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\bin\Debug\net9.0\LinguagemC#.dll
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\bin\Debug\net9.0\LinguagemC#.pdb
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\LinguagemC#.dll
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\refint\LinguagemC#.dll
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\LinguagemC#.pdb
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\LinguagemC#.genruntimeconfig.cache
+C:\Users\rober\OneDrive\Desktop\LinguagemC#\obj\Debug\net9.0\ref\LinguagemC#.dll
